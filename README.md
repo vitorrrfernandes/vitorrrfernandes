@@ -6,7 +6,7 @@ Transformo dados em resposta para perguntas de negócio. Estudo **Sistemas de In
 
 - 📊 **Análise e BI:** SQL, pandas e dashboards em Power BI
 - 🤖 **Machine learning:** preparação dos dados, treino, validação, API e monitoramento
-- 🏛️ **Na FAPEG:** desenvolvimento em Oracle APEX
+- 🏛️ **Na FAPEG:** análise de dados, dashboards, IA e desenvolvimento em Oracle APEX
 
 <a href="https://www.linkedin.com/in/vitor-fernandes-31a42336b/"><img src="assets/linkedin.svg" alt="Vamos conversar no LinkedIn"></a>
 
