@@ -6,13 +6,13 @@ Transformo dados em resposta para perguntas de negócio. Estudo **Sistemas de In
 
 - 📊 **Análise e BI:** SQL, pandas e dashboards em Power BI
 - 🤖 **Machine learning:** preparação dos dados, treino, validação, API e monitoramento
-- 🏛️ **Na FAPEG:** desenvolvimento em Oracle APEX, manutenção de sistema em PHP e MySQL e intranet em SharePoint
+- 🏛️ **Na FAPEG:** desenvolvimento em Oracle APEX, manutenção de sistema web com MySQL e intranet em SharePoint
 
 <a href="https://www.linkedin.com/in/vitor-fernandes-31a42336b/"><img src="assets/linkedin.svg" alt="Vamos conversar no LinkedIn"></a>
 
 ### Ferramentas
 
-<img src="assets/python.svg" alt="Python"> <img src="assets/pandas.svg" alt="pandas"> <img src="assets/sql.svg" alt="SQL"> <img src="assets/powerbi.svg" alt="Power BI"> <img src="assets/sklearn.svg" alt="scikit-learn"> <img src="assets/mlflow.svg" alt="MLflow"> <img src="assets/jupyter.svg" alt="Jupyter"> <img src="assets/flask.svg" alt="Flask"> <img src="assets/apex.svg" alt="Oracle APEX"> <img src="assets/mysql.svg" alt="MySQL"> <img src="assets/php.svg" alt="PHP"> <img src="assets/react.svg" alt="React"> <img src="assets/typescript.svg" alt="TypeScript"> <img src="assets/git.svg" alt="Git">
+<img src="assets/python.svg" alt="Python"> <img src="assets/pandas.svg" alt="pandas"> <img src="assets/sql.svg" alt="SQL"> <img src="assets/powerbi.svg" alt="Power BI"> <img src="assets/sklearn.svg" alt="scikit-learn"> <img src="assets/mlflow.svg" alt="MLflow"> <img src="assets/jupyter.svg" alt="Jupyter"> <img src="assets/flask.svg" alt="Flask"> <img src="assets/apex.svg" alt="Oracle APEX"> <img src="assets/mysql.svg" alt="MySQL"> <img src="assets/git.svg" alt="Git">
 
 ### Projetos em destaque
 
